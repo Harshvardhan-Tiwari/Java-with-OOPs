@@ -1,0 +1,23 @@
+import java.util.Scanner;
+
+public class main
+{
+  public static void main(String[] agrs)
+    {
+       System.out.print("Enter Your Name: ");
+       Scanner obj = new Scanner (System.in);
+       String name = obj.nextLine();
+
+       System.out.print("Enter Your Age: ");
+       int age = obj_Age.nextInt();
+
+       if (age >= 18)
+       {
+         System.out.println(name + " You Are Eligible");
+       }
+       else
+       {
+        System.out.println(name + " You Are Not Eligible");
+       }
+    }
+}
